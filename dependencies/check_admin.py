@@ -1,4 +1,4 @@
-from fastapi import FastAPI,HTTPException
+from fastapi import HTTPException
 
 async def admin_only(current_user: dict):
     if current_user["role"] != "Admin":
@@ -6,3 +6,4 @@ async def admin_only(current_user: dict):
             status_code=403,
             detail="Недостаточно прав",
         )
+    

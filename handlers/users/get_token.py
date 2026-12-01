@@ -1,10 +1,11 @@
+import httpx
+
 from typing import Annotated
 
 from fastapi import APIRouter, Form
 from fastapi.responses import Response
 from config import USERS_URL
 
-import httpx
 
 router = APIRouter()
 

@@ -1,7 +1,7 @@
 from typing import Annotated
 
 import httpx
-from fastapi import FastAPI, Depends, HTTPException
+from fastapi import Depends, HTTPException
 from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
 
 from config import USERS_URL
