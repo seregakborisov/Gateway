@@ -16,7 +16,7 @@ bearer_scheme = HTTPBearer()
 
 class UserSchema(BaseModel):
     username: str
-    password: str    
+    password: str
 
 
 class AddUserSchema(BaseModel):
@@ -253,8 +253,8 @@ async def users_deactivate(
 @app.get("/lessons/get_lessons")
 async def lessons_get(request: Request,
     current_user: Annotated[dict, Depends(get_verified_user)],
-):  
-    
+):
+
     token = request.headers["Authorization"].replace("Bearer ", "")
 
     return await forward_request(
@@ -268,7 +268,7 @@ async def lessons_get(request: Request,
 async def create_lesson(request: Request,
     lesson_data: LessonCreate,
     current_user: Annotated[dict, Depends(get_verified_user)],
-):  
+):
     await teacher_or_admin(current_user)
 
     token = request.headers["Authorization"].replace("Bearer ", "")
