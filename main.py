@@ -152,7 +152,7 @@ async def check_auth(
 
 @app.post("/users/registration")
 async def registration(
-    user_data: UserSchema,
+    #user_data: UserSchema,
     request: Request,
 ):
     return await forward_request(

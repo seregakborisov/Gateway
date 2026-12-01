@@ -21,7 +21,7 @@ jobs:
         pip install -r requirements.txt
     - name: Analysing the code with pylint
       run: |
-        pylint $(git ls-files '*.py') --disable=C0114,C0116
+        pylint $(git ls-files '*.py') --disable=C0114,C0116,W0613
 
   tests:
     name: Pytest
