@@ -6,4 +6,3 @@ async def admin_only(current_user: dict):
             status_code=403,
             detail="Недостаточно прав",
         )
-    

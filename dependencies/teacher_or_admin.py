@@ -6,4 +6,3 @@ async def teacher_or_admin(current_user: dict):
             status_code=403,
             detail="Недостаточно прав",
         )
-    
